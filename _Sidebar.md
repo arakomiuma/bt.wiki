@@ -1,11 +1,7 @@
 [home](https://github.com/arakomiuma/bt/wiki)  
-[3A](https://github.com/arakomiuma/bt/wiki/3A)  
 
-> [1-introduction](https://github.com/arakomiuma/bt/wiki/3A#1-introduction)  
-> > [1-1-l2cap-features](https://github.com/arakomiuma/bt/wiki/3A#11-l2cap-features)  
-> > [1-2-assumptions](https://github.com/arakomiuma/bt/wiki/3A#12-assumptions)  
+Vol.3 Core System Package [Host volume]  
+[Part A Logical Link Control and Adaptation Protocol Specification](https://github.com/arakomiuma/bt/wiki/3A)  
 
-
-[6E](https://github.com/arakomiuma/bt/wiki/6E)  
-> [1-encryption-and-authentication-overview](https://github.com/arakomiuma/bt/wiki/6E#1-encryption-and-authentication-overview)  
-> [2-ccm](https://github.com/arakomiuma/bt/wiki/6E#2-ccm)  
+Vol.6 Core System Package [Low Energy Controller volume]  
+[Part E Low Energy Link Layer Security](https://github.com/arakomiuma/bt/wiki/6E)  
