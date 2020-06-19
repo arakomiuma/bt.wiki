@@ -7,5 +7,5 @@
 
 
 [6E](https://github.com/arakomiuma/bt/wiki/6E)  
-> [1-encryption-and-authentication-overview](https://github.com/arakomiuma/bt/wiki/6E#1-encryption-and-authentication-overview)
-> [2-ccm](https://github.com/arakomiuma/bt/wiki/6E#2-ccm)
+> [1-encryption-and-authentication-overview](https://github.com/arakomiuma/bt/wiki/6E#1-encryption-and-authentication-overview)  
+> [2-ccm](https://github.com/arakomiuma/bt/wiki/6E#2-ccm)  
