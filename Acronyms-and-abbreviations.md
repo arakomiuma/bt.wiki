@@ -1,5 +1,5 @@
 | Acronym or abbreviation | Writing out in full | | Comments | |
-
+| ------------- | ------------- | ------------- | ------------- | ------------- |
 | 8DPSK | 8 phase Differential Phase Shift Keying | 8相差動位相シフトキーイング | 3 Mb/s modulation type used by Enhanced Data rate | エンハンストデータレートで使用する3Mb/s変調方式 |
 | A |  |  |  |  |
 | A2MP | AMP Manager protocol | AMPマネージャプロトコル |  |  |
