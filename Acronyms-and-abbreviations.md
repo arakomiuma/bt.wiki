@@ -94,7 +94,6 @@ The persons who discovered these codes in 1959 (H) and 1960 (B&C) | コードの
 | EIRP | Effective Isotropic Radiated Power | 有効等方性放射パワー | Equivalent power that an isotropic antenna must transmit to provide the same field power density | 等方性アンテナが同じ電界電力密度を提供するために送信しなければならない等電力 |
 | EOC | Extreme Operating Conditions | 極端な動作条件 |  |  |
 | EPR | Encryption Pause and Resume | 暗号化の一時停止と再開 | Mode allowing the device to initiate the pause and resume encryption sequence | デバイスが暗号化シーケンスの一時停止と再開を開始することを可能にするモード |
-|  |  |  |  |  |
 | ER | Encryption Root | 暗号化ルート |  |  |
 | ERP | Extended Rate PHY conforming to Clause 19 | 第19条に準拠した拡張料金PHY |  |  |
 | (e)SCO | Synchronous logical link or Extended Synchronous logical link | 同期論理リンクまたは拡張同期論理リンク | SCO or eSCO | SCOまたはeSCO |
@@ -118,7 +117,6 @@ The persons who discovered these codes in 1959 (H) and 1960 (B&C) | コードの
 | GATT | Generic Attribute profile | 汎用属性プロファイル |  |  |
 | GFSK | Gaussian Frequency Shift Keying | ガウス周波数シフトキーイング |  |  |
 | GIAC | General Inquiry Access Code | 総合お問い合わせアクセスコード | Used for GAP General Discover- able mode and General Inquiry procedure. See Assigned Num- bers. | GAP 一般発見可能モードおよび一般照会の手順で使用されます。Assigned Num-berを参照してください。 |
-|  |  |  |  |  |
 | GTM | Generic Test Methodology | 一般的なテスト方法論 |  |  |
 | H |  |  |  |  |
 | HCI | Host Controller interface | ホストコントローラインタフェース |  |  |
@@ -148,7 +146,6 @@ The persons who discovered these codes in 1959 (H) and 1960 (B&C) | コードの
 | IVm | Initialization Vector (master) | 初期化ベクトル（マスタ |  |  |
 | IVs | Initialization Vector (slave) | 初期化ベクトル（スレーブ |  |  |
 | J |  |  |  |  |
-|  |  |  |  |  |
 | JRL | Japanese Radio Law | 電波法 |  |  |
 | K |  |  |  |  |
 | KCC | Korea Communications Commis- sion | 韓国通信委員会 |  |  |
@@ -174,7 +171,6 @@ The persons who discovered these codes in 1959 (H) and 1960 (B&C) | コードの
 | LSTO | Link Supervision Timeout event | リンク監視タイムアウトイベント | Controller can send LSTO event to Host | コントローラはホストにLSTOイベントを送信することができます。 |
 | LT_ADDR | Logical Transport ADDRess | 論理トランスポートＡＤＤＤＲＥＳ |  |  |
 | LTK | Long-Term Key | 長期キー |  |  |
-|  |  |  |  |  |
 | M |  |  |  |  |
 | M | Master or Mandatory | マスターまたは必須 |  |  |
 | MAC | Medium Access Control | 中型アクセス制御 |  |  |
@@ -203,7 +199,6 @@ The persons who discovered these codes in 1959 (H) and 1960 (B&C) | コードの
 | O |  |  |  |  |
 | O | Optional | オプション |  |  |
 | OBEX | OBject EXchange protocol | オブジェクト交換プロトコル |  |  |
-|  |  |  |  |  |
 | OCF | OpCode Command Field | OpCode コマンドフィールド |  |  |
 | OGF | OpCode Group Field | オペコードグループフィールド |  |  |
 | OOB | Out of Band | アウトオブバンド |  |  |
@@ -230,7 +225,6 @@ The persons who discovered these codes in 1959 (H) and 1960 (B&C) | コードの
 | RAND | Random number | 乱数 |  |  |
 | RF | Radio Frequency | 無線周波数 |  |  |
 | RFC | Request For Comments | コメントのお願い |  |  |
-|  |  |  |  |  |
 | RFCMode | Retransmission and Flow Control Mode | 再送およびフロー制御モード |  |  |
 | RFCOMM |  |  | Serial cable emulation protocol based on ETSI TS 07.10 | ETSI TS 07.10 に基づくシリアルケーブルエミュレーションプロトコル |
 | RFU | Reserved for future use | 将来の使用のために予約 |  |  |
@@ -257,7 +251,6 @@ The persons who discovered these codes in 1959 (H) and 1960 (B&C) | コードの
 | SM | Security Manager | セキュリティマネージャー |  |  |
 | SMP | Security Manager Protocol | セキュリティマネージャプロトコル |  |  |
 | SN | Sequence Number | シーケンス番号 |  |  |
-|  |  |  |  |  |
 | SRES | Signed Response | 署名された応答 |  |  |
 | SRK | Signature Resolving Key | 署名解決キー |  |  |
 | SS | Supplementary Services | 補足的なサービス |  |  |
@@ -284,7 +277,6 @@ The persons who discovered these codes in 1959 (H) and 1960 (B&C) | コードの
 | UI | Unnumbered Information | 番号のない情報 |  |  |
 | ULAP | Upper and Lower Address Parts | 上・下アドレスパーツ |  |  |
 | USB | Universal Serial Bus | ユニバーサルシリアルバス |  |  |
-|  |  |  |  |  |
 | UTF-8 | 8-bit UCS/Unicode Transformation Format | 8ビットUCS/ユニコード変換フォーマット |  |  |
 | UUID | Universal Unique Identifier | 普遍的一意識別子 |  |  |
 | W |  |  |  |  |
