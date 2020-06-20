@@ -1,6 +1,7 @@
 ## Bluetooth Core Specification v5.1
 
 #### [Home](https://github.com/arakomiuma/bt/wiki)  
+#### [Nomenclature](https://github.com/arakomiuma/bt/Nomenclature)  
 
 #### Vol.1 Architecture & Terminology Overview
 * [[Part A] Architecture](https://github.com/arakomiuma/bt/wiki/1A)  
