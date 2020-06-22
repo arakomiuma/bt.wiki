@@ -1,6 +1,7 @@
 #### Vol.1 Architecture & Terminology Overview
 * [[Part A] Architecture](https://github.com/arakomiuma/bt/wiki/1A)  
-3-6 New
+3-6 New  
+4-1-2 New  
 5-1  
 5-2  
 5-3  
