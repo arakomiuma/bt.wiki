@@ -6,6 +6,7 @@
 5-2  
 5-3  
 5-4  
+6-4 New  
 
 #### Vol.2 Core System Package [BR/EDR Controller volume]
 
