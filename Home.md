@@ -50,6 +50,9 @@
 * [[Part B] Link Layer Specification](https://github.com/arakomiuma/bt/wiki/6B)  
 1-4  
 3-2 New  
+4-2-2 New  
+4-2-3 New  
+4-2-4 New
 4-4-4  
 4-4-5  
 4-5  
