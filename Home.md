@@ -65,6 +65,12 @@
 4-4-5  
 4-5  
 
+
+* [[Part D] Message Sequence Charts](https://github.com/arakomiuma/bt/wiki/6D)  
+
+
+
+
 * [[Part E] Low Energy Link Layer Security](https://github.com/arakomiuma/bt/wiki/6E)  
 1  
 2  
