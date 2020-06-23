@@ -67,7 +67,11 @@
 
 
 * [[Part D] Message Sequence Charts](https://github.com/arakomiuma/bt/wiki/6D)  
-
+1 New  
+2 New  
+3 New  
+4 New  
+5 New  
 
 
 
