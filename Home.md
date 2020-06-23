@@ -1,17 +1,17 @@
 #### Vol.1 Architecture & Terminology Overview
 * [[Part A] Architecture](https://github.com/arakomiuma/bt/wiki/1A)  
-3-5-5-2 New  
-3-5-5-3 New  
-3-6 New  
-4-1-2 New  
+3-5-5-2  
+3-5-5-3  
+3-6  
+4-1-2  
 5-1  
 5-2  
 5-3  
 5-4  
-6-2 New  
-6-3 New  
-6-4 New  
-6-5 New  
+6-2  
+6-3  
+6-4  
+6-5  
 
 #### Vol.2 Core System Package [BR/EDR Controller volume]
 
@@ -51,10 +51,13 @@
 #### Vol.6 Core System Package [Low Energy Controller volume] 
 * [[Part B] Link Layer Specification](https://github.com/arakomiuma/bt/wiki/6B)  
 1-4  
-3-2 New  
-4-2-2 New  
-4-2-3 New  
-4-2-4 New
+3-2  
+4-4-1 New  
+4-4-2 New  
+4-4-3 New  
+4-2-2  
+4-2-3  
+4-2-4  
 4-4-4  
 4-4-5  
 4-5  
