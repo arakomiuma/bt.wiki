@@ -20,6 +20,7 @@
 
 #### Vol.6 Core System Package [Low Energy Controller volume] 
 * [[Part B] Link Layer Specification](https://github.com/arakomiuma/bt/wiki/6B)  
+* [[Part D] Message Sequence Charts](https://github.com/arakomiuma/bt/wiki/6D)  
 * [[Part E] Low Energy Link Layer Security](https://github.com/arakomiuma/bt/wiki/6E)  
 
 #### Vol.7 Core System Package [Wireless Coexistence volume]
