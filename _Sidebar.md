@@ -30,3 +30,7 @@
 * [[Part B] 5.1 LINK LAYER CONTROL PROCEDURES JAD](https://github.com/arakomiuma/bt/wiki/6B51JAD)  
 * [[Part B] 5.1 LINK LAYER CONTROL PROCEDURES JAG](https://github.com/arakomiuma/bt/wiki/6B51JAG)  
 
+* [[Part B] 5.2 - 5.5 EN](https://github.com/arakomiuma/bt/wiki/6B52-55En)  
+* [[Part B] 5.2 - 5.5 JAD](https://github.com/arakomiuma/bt/wiki/6B52-55JAD)  
+* [[Part B] 5.2 - 5.5 JAG](https://github.com/arakomiuma/bt/wiki/6B52-55JAG)  
+
