@@ -64,7 +64,11 @@
 4-4-4  
 4-4-5  
 4-5  
-
+5-1 New  
+5-2 New  
+5-3 New  
+5-4 New  
+5-5 New  
 
 * [[Part D] Message Sequence Charts](https://github.com/arakomiuma/bt/wiki/6D)  
 1  
