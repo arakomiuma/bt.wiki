@@ -24,3 +24,6 @@
 * [[Part E] Low Energy Link Layer Security](https://github.com/arakomiuma/bt/wiki/6E)  
 
 #### Vol.7 Core System Package [Wireless Coexistence volume]
+
+---
+* [[Part B] 5.1 LINK LAYER CONTROL PROCEDURES EN](https://github.com/arakomiuma/bt/wiki/6B51En)  
