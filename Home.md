@@ -1,8 +1,8 @@
 #### Vol.1 Architecture & Terminology Overview
 * [[Part A] Architecture](https://github.com/arakomiuma/bt/wiki/1A)  
-3-3-2 New  
-3-4-3 New  
-3-5-4-6 New  
+3-3-2  
+3-4-3  
+3-5-4-6  
 3-5-5-2  
 3-5-5-3  
 3-6  
@@ -55,9 +55,9 @@
 * [[Part B] Link Layer Specification](https://github.com/arakomiuma/bt/wiki/6B)  
 1-4  
 3-2  
-4-4-1 New  
-4-4-2 New  
-4-4-3 New  
+4-4-1  
+4-4-2  
+4-4-3  
 4-2-2  
 4-2-3  
 4-2-4  
@@ -67,13 +67,13 @@
 
 
 * [[Part D] Message Sequence Charts](https://github.com/arakomiuma/bt/wiki/6D)  
-1 New  
-2 New  
-3 New  
-4 New  
-5 New  
-6 New  
-7 New  
+1  
+2  
+3  
+4  
+5  
+6  
+7  
 
 
 
