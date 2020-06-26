@@ -27,3 +27,6 @@
 
 ---
 * [[Part B] 5.1 LINK LAYER CONTROL PROCEDURES EN](https://github.com/arakomiuma/bt/wiki/6B51En)  
+* [[Part B] 5.1 LINK LAYER CONTROL PROCEDURES JAD](https://github.com/arakomiuma/bt/wiki/6B51JAD)  
+* [[Part B] 5.1 LINK LAYER CONTROL PROCEDURES JAG](https://github.com/arakomiuma/bt/wiki/6B51JAG)  
+
