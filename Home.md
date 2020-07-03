@@ -33,6 +33,11 @@
 10-5  
 10-6  
 
+* [[Part G] Generic Attribute Profile (GATT)](https://github.com/arakomiuma/bt/wiki/3G)  
+1 New  
+2 New   
+3 New  
+
 * [[Part H] Security Manager Specification](https://github.com/arakomiuma/bt/wiki/3H)  
 1-1  
 1-2  
@@ -64,11 +69,11 @@
 4-4-4  
 4-4-5  
 4-5  
-5-1 New  
-5-2 New  
-5-3 New  
-5-4 New  
-5-5 New  
+5-1  
+5-2  
+5-3  
+5-4  
+5-5  
 
 * [[Part D] Message Sequence Charts](https://github.com/arakomiuma/bt/wiki/6D)  
 1  
@@ -78,8 +83,6 @@
 5  
 6  
 7  
-
-
 
 * [[Part E] Low Energy Link Layer Security](https://github.com/arakomiuma/bt/wiki/6E)  
 1  
