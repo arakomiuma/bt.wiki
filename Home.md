@@ -37,6 +37,8 @@
 1 New  
 2 New   
 3 New  
+7 New  
+8 New  
 
 * [[Part H] Security Manager Specification](https://github.com/arakomiuma/bt/wiki/3H)  
 1-1  
