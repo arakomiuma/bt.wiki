@@ -12,6 +12,7 @@
 #### Vol.3 Core System Package [Host volume]
 * [[Part A] Logical Link Control and Adaptation Protocol Specification](https://github.com/arakomiuma/bt/wiki/3A)  
 * [[Part C] Generic Access Profile](https://github.com/arakomiuma/bt/wiki/3C)  
+* [[Part G] Generic Attribute Profile (GATT)](https://github.com/arakomiuma/bt/wiki/3G)  
 * [[Part H] Security Manager Specification](https://github.com/arakomiuma/bt/wiki/3H)  
 
 #### Vol.4 Host Controller Interface [Transport Layer]
