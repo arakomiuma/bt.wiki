@@ -26,10 +26,3 @@
 
 #### Vol.7 Core System Package [Wireless Coexistence volume]
 
----
-* [Vol.6 [Part B] 5 EN](https://github.com/arakomiuma/bt/wiki/6B51En)  
-* [Vol.6 [Part B] 5 JAD](https://github.com/arakomiuma/bt/wiki/6B51JAD)  
- 
-
-* [Vol.3 [Part G] 1-3EN](https://github.com/arakomiuma/bt/wiki/3G1-3En)  
-
