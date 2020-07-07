@@ -34,11 +34,11 @@
 10-6  
 
 * [[Part G] Generic Attribute Profile (GATT)](https://github.com/arakomiuma/bt/wiki/3G)  
-1 New  
-2 New   
-3 New  
-7 New  
-8 New  
+1  
+2   
+3  
+7  
+8  
 
 * [[Part H] Security Manager Specification](https://github.com/arakomiuma/bt/wiki/3H)  
 1-1  
